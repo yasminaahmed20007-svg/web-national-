@@ -1,0 +1,290 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url(edited.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 5px -1px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+.logo{
+  color: #a92ebe;
+  font-size: 24px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.logo span {
+    background:url(download3.jpg);
+    padding: 2px 15px;
+    border-radius: 50px;
+    color: #fff;
+    box-shadow: 0 4px 15px rgb(235 229 253 / 40%);
+    font-family: 'Poppins', sans-serif;
+    position: relative;
+    display: inline-block;
+    z-index: 1;
+    font-weight: bold;
+}
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.navbar ul li a {
+  text-decoration: none;
+  color: rgb(186 64 195);
+  transition: 0.3s;
+}
+.navbar ul li a:hover {
+  color: #6d6672;
+}
+.best h1{
+  text-align: center;
+  color: #d0badf;
+}
+.best h3{
+  color: #d0badf;
+}
+.best h3 span{
+  font-size: 28px;
+  color: #2a0841;
+}
+
+
+.pros_list{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  list-style: none;
+  padding: 20px;
+}
+.pros_list li{
+  background-image: url(option2.avif);
+  background-position: center;
+  background-size: cover;
+  border: 1px solid gray;
+  border-radius: 15px;
+  padding: 20px;
+  width: 90%;
+  max-width: 510px;
+  min-height: 70px;
+  color: white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+.pros_list li span{
+  color: rgb(174 158 158);
+}
+.yy{
+  background-color: rgba(0, 0, 0, 0.7);
+  text-align: center;
+  color: #d0badf;
+  border-radius: 50px;
+  padding: 10px 40px;
+}
+#new{
+  color:  #d0badf;
+  border-radius: 10px;
+  background-size: cover;
+  background-color: #2a0841;
+}
+.yy, #new, .submit-btn {
+    margin-left: auto !important;
+    margin-right: auto !important;
+    display: block;
+    width: fit-content;
+}
+footer{
+    color: #d0badf;
+}
+/* =============================================================================================== */
+.fields{
+  display: flex;
+  justify-content: center;
+  width: 90%;
+  margin: 40px auto;
+  overflow-x: auto;
+}
+table{
+  width: 100%;
+  color: #431b5d;
+  border-collapse: collapse;
+  background: url(download3.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: right 50%;
+  box-shadow: 0 4px 15px #ffffffb8;
+  border-radius: 15px;
+  overflow: hidden;
+  font-family: sans-serif;
+}
+thead {
+  background-color: #9067977a;
+  color: #2a0841;
+}
+th{
+  padding: 15px;
+  text-align: left;
+  font-size: 15px;
+  letter-spacing: 1px;
+}
+td{
+  padding: 15px;
+  border-bottom: 1px solid rgb(255 255 255 / 66%);
+}
+tbody tr :hover{
+  background: rgba(77, 11, 101, 0.1);
+  transition: 0.3s;
+}
+.my {
+  background-color: rgba(0, 0, 0, 0.7);
+  text-align: center;
+  color: #d0badf;
+  border-radius: 10px;
+  border: 1px solid #d0badf;
+  padding: 15px 20px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 20px;
+  width: 50%;
+  margin: 10px auto;
+  box-shadow: 0 4px 15px #ffffffb8;
+}
+.radio-group{
+  background: url(download3.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 250px;
+  padding: 15px 10px;
+  box-shadow: 0 4px 10px  #ffffffb8;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 16px;
+  width: 30%;
+  text-align: left;
+  display: flex;
+}
+.radio-group, .contact-us p {
+    width: 90%; /* Mobile first */
+    max-width: 400px; /* Desktop limit */
+    margin: 10px auto;
+}
+.submit-btn{
+  padding: 20px;
+  height: 70px;
+  margin-top: -40px;
+  margin-left: 560px;
+  box-shadow: 0 4px 10px #ffffffb8;
+  border-radius: 10px;
+}
+.add-course-container h2{
+  color: #d088ff;
+  box-shadow: 0 4px 10px #ffffffb8;
+  text-align: center;
+  width: 255px;
+  border-radius: 20px;
+}
+.contact-us p{
+  color: #7d37ab;
+  display: flex;
+  text-align: left;
+  background: url(download3.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 10px 15px;
+  width: 30%;
+  height: 40px;
+  border-radius: 60px;
+  box-shadow: 0 4px 10px #ffffffb8;
+  justify-content: center;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 10px;
+}
+/* ================= Responsive Media Queries ================= */
+
+/*@media (max-width: 768px) {
+    .navbar ul {
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }*/
+    /*
+    .my {
+        width: 90%;
+    th, td {
+        padding: 8px; 
+        font-size: 13px;
+    }
+    .submit-btn {
+        margin-top: 20px;
+        width: 100%; 
+        height: auto;
+    }
+}*/
+/* ================= Mobile Optimization (max-width: 768px) ================= */
+@media (max-width: 768px) {
+    
+    /* 1. Fix the Navbar */
+    .navbar {
+        flex-direction: column; /* Stack logo and links */
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .navbar ul {
+        flex-direction: row; /* Keep links in a row but let them wrap */
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px; /* Replaces the huge 130px gap */
+        padding: 0;
+    }
+
+    /* 2. Fix the "Why Choose Us" Header */
+    .best h1 {
+        font-size: 1.5rem;
+        padding: 0 10px;
+    }
+
+    .yy {
+        margin-left: auto !important; /* Centering the button */
+        margin-right: auto !important;
+        width: 85%; /* Make it wide enough to read on mobile */
+        font-size: 14px;
+    }
+
+    /* 3. Stack the 4 Cards (Pros List) */
+    .pros_list {
+        flex-direction: column; /* This is key to getting the vertical stack */
+        align-items: center;
+        gap: 15px;
+    }
+
+    .pros_list li {
+        width: 90%; /* Make cards take full width minus padding */
+        max-width: 100%; 
+        min-height: auto;
+        padding: 15px;
+    }
+
+    /* 4. Fix the "Explore Courses" Button */
+    #new {
+        margin-left: auto !important;
+        margin-right: auto !important;
+        display: block;
+        width: fit-content;
+        padding: 10px 20px;
+    }
+}
